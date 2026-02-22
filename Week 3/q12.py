@@ -3,7 +3,7 @@
 #amount of coins possible.
 
 wallet = int(input('How many knuts do you have: '))
-# 993 / 493 = 2 gallons
+# 993 / 493 = 2 gallons FLOOR DIVISION
 galleons =  wallet // 493 
 # 993 - (493 * 2) = 7 knuts 
 knuts_remaining = wallet - (galleons * 493)
